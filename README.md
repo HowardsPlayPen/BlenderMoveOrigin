@@ -2,6 +2,8 @@
 
 A Blender addon that sets an object's origin to a chosen corner of its bounding box and optionally moves the object to the global origin (0,0,0).
 
+It is useful to me as using the Blender FabEx addon for CNC it is always useful to move the origin of pieces to control how it should CNC
+
 ## Requirements
 
 - Blender 4.2 or newer (including Blender 5.x)
